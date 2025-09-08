@@ -1,0 +1,38 @@
+[
+  {
+    "Marca": "Chevrolet",
+    "Modelo": "Celta",
+    "Ano": 2008,
+    "Cor": "prata",
+    "KM": 180000,
+    "ValorCompra": 18000,
+    "ValorVenda": 22000
+  },
+  {
+    "Marca": "Chevrolet",
+    "Modelo": "Celta",
+    "Ano": 2007,
+    "Cor": "prata",
+    "KM": 120000,
+    "ValorCompra": 15000,
+    "ValorVenda": 20000
+  },
+  {
+    "Marca": "hyundai",
+    "Modelo": "hb20",
+    "Ano": 2012,
+    "Cor": "preto",
+    "KM": 40000,
+    "ValorCompra": 0,
+    "ValorVenda": 50000
+  },
+  {
+    "Marca": "chevrolet",
+    "Modelo": "celta",
+    "Ano": 2020,
+    "Cor": "preto",
+    "KM": 20000,
+    "ValorCompra": 10000,
+    "ValorVenda": 20000
+  }
+]
